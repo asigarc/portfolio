@@ -8,6 +8,7 @@ import Skills from './sections/Skills';
 import Contact from './sections/Contact';
 import Reveal from './components/Reveal';
 import AmbientBackground from './components/AmbientBackground';
+import { Analytics } from '@vercel/analytics/react';
 
 export default function App() {
   const [lang, setLang] = useState('es');
@@ -35,6 +36,8 @@ export default function App() {
       <Reveal delay={100}>
         <Footer lang={lang} />
       </Reveal>
+
+      <Analytics />
     </div>
   );
 }
